@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Credentials and Secrets
+*.json
+test-*.json
+
+# Excel and Data
+*.xlsx
+~$*.xlsx
+bitrix_dashboard.xlsx
